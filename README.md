@@ -11,7 +11,7 @@
 
 ## 🖥️ Quem está do outro lado da tela
 
-<img src="vortice.png" align="right" width="360" alt="Rastros de luz em espiral" />
+<img src="espiral-suave.png" align="right" width="360" alt="Rastros de luz em espiral" />
 
 Curso **Análise e Desenvolvimento de Sistemas** na **FAFIRE**, a caminho do 3º período.
 
