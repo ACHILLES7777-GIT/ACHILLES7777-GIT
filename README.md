@@ -6,17 +6,18 @@
   <img src="https://readme-typing-svg.demolab.com?font=EB+Garamond&size=22&pause=1800&color=C9D1D9&center=true&vCenter=true&width=900&height=60&lines=%E2%80%9CN%C3%A3o+%C3%A9+porque+as+coisas+s%C3%A3o+dif%C3%ADceis+que+n%C3%A3o+ousamos.%E2%80%9D+%E2%80%94+S%C3%AAneca;%E2%80%9C%C3%89+porque+n%C3%A3o+ousamos+que+elas+s%C3%A3o+dif%C3%ADceis.%E2%80%9D+%E2%80%94+S%C3%AAneca;%E2%80%9CQuem+tem+um+porqu%C3%AA+suporta+quase+qualquer+como.%E2%80%9D+%E2%80%94+Nietzsche;%E2%80%9CTudo+o+que+%C3%A9+excelente+%C3%A9+t%C3%A3o+dif%C3%ADcil+quanto+raro.%E2%80%9D+%E2%80%94+Espinosa" alt="Citações de Sêneca, Nietzsche e Espinosa" />
 </p>
 
+# E aí, aqui é o Achilles
+### Estudante de ADS na FAFIRE · Aprendiz de desenvolvedor
+
 ## Prólogo
 
 <img src="vortice.png" align="right" width="360" alt="Rastros de luz em espiral" />
 
-Sou Achilles, estudante de **Análise e Desenvolvimento de Sistemas** na **FAFIRE**, a caminho do terceiro período.
+Curso **Análise e Desenvolvimento de Sistemas** na **FAFIRE**, a caminho do terceiro período.
 
-Programo em **Python** e **Java**, escrevo páginas em **HTML** e tenho um interesse particular por **inteligência artificial aplicada a vídeo**.
+Meus domínios são **Python, Java e HTML**.
 
-Dele nasceu o **achilles**: uma aplicação que reconhece padrões em vídeos e os divide em cortes menores para o YouTube.
-
-Fora do código, divido o tempo entre jogos, leitura e edição de vídeo.
+Longe das aulas, o tempo se divide entre jogos, leitura e edição de vídeo.
 
 <br clear="right"/>
 
@@ -38,6 +39,6 @@ Fora do código, divido o tempo entre jogos, leitura e edição de vídeo.
   <img src="https://raw.githubusercontent.com/ACHILLES7777-GIT/ACHILLES7777-GIT/output/pacman-contribution-graph-dark.svg" width="900" alt="Animação do histórico de contribuições" />
 </p>
 
-## Princípio
+## Filosofia pessoal
 
 <p align="center"><em>“Não há nada nesse mundo que, determinado, eu não consiga.”</em></p>
