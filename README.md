@@ -6,7 +6,7 @@
 ### Estudante de ADS na FAFIRE · Aprendiz de desenvolvedor
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=C9D1D9&center=true&vCenter=true&width=900&height=60&lines=Determinado%2C+eu+consigo.;Cada+bug+%C3%A9+s%C3%B3+mais+uma+fase+para+passar.;Ler%2C+jogar%2C+editar+e+programar.;Hoje+um+commit%2C+amanh%C3%A3+um+projeto+inteiro." alt="Frases animadas" />
+  <img src="https://readme-typing-svg.demolab.com?font=EB+Garamond&size=22&pause=1800&color=C9D1D9&center=true&vCenter=true&width=900&height=60&lines=%E2%80%9CN%C3%A3o+%C3%A9+porque+as+coisas+s%C3%A3o+dif%C3%ADceis+que+n%C3%A3o+ousamos.%E2%80%9D+%E2%80%94+S%C3%AAneca;%E2%80%9C%C3%89+porque+n%C3%A3o+ousamos+que+elas+s%C3%A3o+dif%C3%ADceis.%E2%80%9D+%E2%80%94+S%C3%AAneca;%E2%80%9CQuem+tem+um+porqu%C3%AA+suporta+quase+qualquer+como.%E2%80%9D+%E2%80%94+Nietzsche;%E2%80%9CTudo+o+que+%C3%A9+excelente+%C3%A9+t%C3%A3o+dif%C3%ADcil+quanto+raro.%E2%80%9D+%E2%80%94+Espinosa" alt="Citações de Sêneca, Nietzsche e Espinosa" />
 </p>
 
 ## 🖥️ Quem está do outro lado da tela
@@ -25,7 +25,7 @@ Longe das aulas, você me encontra **jogando**, **lendo** ou **editando vídeos*
 <img src="https://skillicons.dev/icons?i=python,java,html,css,js" alt="Python, Java, HTML, CSS e JavaScript" />
 
 ## 🔥 Constância em números
-<img src="https://streak-stats.demolab.com?user=ACHILLES7777-GIT&theme=city_lights&hide_border=false&border_radius=5&locale=pt_BR" alt="Sequência de contribuições" />
+<img src="https://streak-stats.demolab.com?user=ACHILLES7777-GIT&locale=pt_BR&hide_border=true&background=000000&ring=E6EDF3&fire=E6EDF3&stroke=30363D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="Sequência de contribuições" />
 
 ## 👾 Devorando commits
 <img src="https://raw.githubusercontent.com/ACHILLES7777-GIT/ACHILLES7777-GIT/output/pacman-contribution-graph-dark.svg" alt="Pac-Man das contribuições" />
