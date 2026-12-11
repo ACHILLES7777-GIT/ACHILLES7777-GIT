@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" width="900" alt="Achilles: determinado, eu consigo" />
+  <img src="banner-achilles.png" width="900" alt="Achilles: determinado, eu consigo" />
 </p>
 
 # Eai, aqui é o Achilles
