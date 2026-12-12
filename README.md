@@ -2,7 +2,7 @@
   <img src="banner-nome.png" width="900" alt="Achilles" />
 </p>
 
-# Eai, aqui é o Achilles
+# Eai, aqui é o Aquiles
 ### Estudante de ADS na FAFIRE · Aprendiz de desenvolvedor
 
 <p align="center">
